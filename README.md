@@ -58,8 +58,8 @@ ohne Batterie / without battery | mit Batterie / with battery | Notstrom / emerg
 ### Stromnetzzustand / Grid state
 
 Normalbetrieb / normal operation | Vorlaufzeit / lead time | Gefährdung / alert stage 1 | Gefährdung / alert stage 2 | Notzustand / emergency
------------------|-----------|---------------|---------------|
-![normal operation](grid/normal.svg) | ! [lead time](grid/lead_time.svg) | ![alert stage 1](grid/alert_stage_1.svg) | ![alert stage 2](grid/alert_stage_2.svg) | ![emergency](grid/emergency.svg)
+-----------------|-----------|---------------|---------------|-----------
+![normal operation](grid/normal.svg) | ![lead time](grid/lead_time.svg) | ![alert stage 1](grid/alert_stage_1.svg) | ![alert stage 2](grid/alert_stage_2.svg) | ![emergency](grid/emergency.svg)
 
 ## Lizenz und Nutzungsrechte
 
