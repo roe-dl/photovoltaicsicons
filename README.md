@@ -61,7 +61,7 @@ Normalbetrieb / normal operation | Vorlaufzeit / lead time | Gefährdung / alert
 -----------------|-----------|---------------|---------------|-----------
 ![normal operation](grid/normal.svg) | ![lead time](grid/lead_time.svg) | ![alert stage 1](grid/alert_stage_1.svg) | ![alert stage 2](grid/alert_stage_2.svg) | ![emergency](grid/emergency.svg)
 
-electricity pylon |
+Freileitungsmast / electricity pylon |
 ------------------|
 ![electricity pylon](grid/electricitypylon.svg) |
 
