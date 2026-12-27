@@ -4,13 +4,13 @@
 
 Normalbetrieb / normal operation | Vorlaufzeit / lead time | Gefährdung / alert stage 1 | Gefährdung / alert stage 2 | Notzustand / emergency
 -----------------|-----------|---------------|---------------|-----------
-![normal operation](grid/normal.svg) | ![lead time](grid/lead_time.svg) | ![alert stage 1](grid/alert_stage_1.svg) | ![alert stage 2](grid/alert_stage_2.svg) | ![emergency](grid/emergency.svg)
+![normal operation](normal.svg) | ![lead time](lead_time.svg) | ![alert stage 1](alert_stage_1.svg) | ![alert stage 2](alert_stage_2.svg) | ![emergency](emergency.svg)
 
 ## Andere
 
 Freileitungsmast / electricity pylon |
 ------------------|
-![electricity pylon](grid/electricitypylon.svg) |
+![electricity pylon](electricitypylon.svg) |
 
 Die Darstellung zeigt symbolisch die Bauform eines Freileitungsmastes, wie er standardmäßig in der DDR für 220kV-Leitungen verwendet wurde und noch immer überall zu sehen ist.
 
