@@ -16,9 +16,9 @@ Freileitungsmast / electricity pylon |
 ------------------|
 ![electricity pylon](electricitypylon.svg) |
 
-Die Darstellung zeigt symbolisch die Bauform eines Freileitungsmastes, wie er standardmäßig in der DDR für 220kV-Leitungen verwendet wurde und noch immer überall zu sehen ist.
+Die Darstellung zeigt symbolisch die Bauform eines Freileitungsmastes, wie er standardmäßig in der DDR für 110kV/220kV-Leitungen verwendet wurde und noch immer überall zu sehen ist.
 
-The symbol was inspired by the electricity pylon used in the former GDR for 220kV overhead power lines. 
+The symbol was inspired by the electricity pylon used in the former GDR for 110kV/220kV overhead power lines. 
 
 ## Links
 
